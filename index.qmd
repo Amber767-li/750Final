@@ -110,8 +110,6 @@ Finally, turning to `pd.crosstab()` we create a tally of adoptions by month and 
 # Derive calendar month from license_issue_date
 df['month']= df['license_issue_date'].apply(lambda x: x.split(' ')[0])
 
-display(df.sample(3))
-
 # Remap month names to abbreviations with number
 df['month'] = df['month'].map({'January': '01 Jan', 'February': '02 Feb', 
     'March': '03 Mar', 'April': '04 Apr', 'May': '05 May', 'June': '06 Jun', 
