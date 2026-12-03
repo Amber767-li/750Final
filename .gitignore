@@ -39,3 +39,7 @@ venv/
 *~
 .env
 .Renviron
+
+**/*.quarto_ipynb
+
+/anaconda_projects/
