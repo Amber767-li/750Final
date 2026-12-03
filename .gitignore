@@ -1,0 +1,41 @@
+
+# macOS and Windows
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# R and RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Quarto caches and local preview output
+/.quarto/
+/_site/
+/index.html
+/index_files/
+*_cache/
+
+# Editors and local settings
+.vscode/
+.idea/
+*.swp
+*~
+.env
+.Renviron
