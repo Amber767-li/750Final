@@ -72,10 +72,8 @@ These data contain `{python} f"{obs:,}"` observations and `{python} cols` column
 #| tbl-cap: "Sample of Seattle Pets Dataset"
 #| tbl-summary: "Random sample of 3 observations from the Seattle pets dataset."
 # Review a sample of the cleaned data
-display(df.sample(3))
-
-# Review a sample of the original data
-display(df_original.sample(3))
+sample_table = df.sample(3, random_state=42)
+display(Markdown(sample_table.to_markdown(index=False)))
 ```
 A common pattern when working with data in Python, a Quarto document, or a Jupyter notebook is to create a "data dictionary" that describes the variables in the dataset. This dictionary is useful for understanding the data and for documentation purposes. Here the code creates that dictionary and then uses Pandas to render a table that operates as a data dictionary for readers.
 ```{python}
